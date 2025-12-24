@@ -108,6 +108,9 @@ class ConfigGUI:
         mcp_frame = ttk.LabelFrame(content_frame, text="MCP服务器配置", padding="10")
         mcp_frame.pack(fill=tk.X, pady=5)
         
+        # MCP服务器模式
+        self.create_combobox(mcp_frame, "MCP服务器模式", "mcp_server_mode", ["http", "stdio"])
+        
         # MCP服务器主机
         self.create_entry(mcp_frame, "MCP Server 主机", "mcp_server_host", 10)
         

@@ -4,6 +4,7 @@
     "monitor_interval": 5,
     "log_level": "INFO",
     "log_file_path": "D:\\my_files\\2025\\LLM-Trae\\obsidian_auto_notes\\logs\\app.log",
+    "mcp_server_mode": "stdio",
     "mcp_server_host": "localhost",
     "mcp_server_port": 8001,
     "monitor_enabled": true,

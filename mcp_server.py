@@ -18,6 +18,7 @@ class MCPServer:
         """
         self.is_running = False
         self.server_thread = None
+        self.mode = config_manager.get('mcp_server_mode', 'http')  # http 或 stdio
         self.host = config_manager.get('mcp_server_host', 'localhost')
         self.port = config_manager.get('mcp_server_port', 8000)
     
@@ -65,13 +66,21 @@ class MCPServer:
         """
         异步运行MCP服务器
         """
-        # 创建FastMCP实例，直接传递host和port参数
-        mcp_server = FastMCP(
-            name="Obsidian自动生成笔记",
-            instructions="这是一个用于自动保存笔记到Obsidian的MCP服务器",
-            host=self.host,
-            port=self.port
-        )
+        # 根据模式创建FastMCP实例
+        if self.mode == 'stdio':
+            # stdio模式不需要host和port参数
+            mcp_server = FastMCP(
+                name="Obsidian自动生成笔记",
+                instructions="这是一个用于自动保存笔记到Obsidian的MCP服务器"
+            )
+        else:
+            # http模式需要host和port参数
+            mcp_server = FastMCP(
+                name="Obsidian自动生成笔记",
+                instructions="这是一个用于自动保存笔记到Obsidian的MCP服务器",
+                host=self.host,
+                port=self.port
+            )
         
         # 定义保存笔记工具
         @mcp_server.tool()
@@ -88,13 +97,18 @@ class MCPServer:
             """
             return self.handle_save_note(content, title)
         
-        # 运行HTTP服务器
+        # 根据模式选择运行方式
         try:
-            logger.info(f"启动HTTP MCP服务器，监听 {self.host}:{self.port}")
-            # 运行streamable HTTP服务器
-            await mcp_server.run_streamable_http_async()
+            if self.mode == 'stdio':
+                logger.info("启动STDIO MCP服务器")
+                # 运行stdio模式的MCP服务器
+                await mcp_server.run_stdio_async()
+            else:
+                logger.info(f"启动HTTP MCP服务器，监听 {self.host}:{self.port}")
+                # 运行streamable HTTP服务器
+                await mcp_server.run_streamable_http_async()
         except Exception as e:
-            logger.error(f"启动HTTP MCP服务器失败: {e}")
+            logger.error(f"启动MCP服务器失败: {e}")
             raise
     
     def handle_save_note(self, content, title=None):
@@ -135,14 +149,16 @@ class MCPServer:
         """
         更新MCP服务器配置
         """
+        old_mode = self.mode
         old_host = self.host
         old_port = self.port
         
+        self.mode = config_manager.get('mcp_server_mode', 'http')
         self.host = config_manager.get('mcp_server_host', 'localhost')
         self.port = config_manager.get('mcp_server_port', 8000)
         
         # 如果配置发生变化，重启服务器
-        if (old_host != self.host or old_port != self.port) and self.is_running:
+        if (old_mode != self.mode or old_host != self.host or old_port != self.port) and self.is_running:
             self.stop()
             self.start()
     
@@ -155,6 +171,7 @@ class MCPServer:
         """
         return {
             'is_running': self.is_running,
+            'mode': self.mode,
             'host': self.host,
             'port': self.port
         }
