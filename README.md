@@ -1,0 +1,2 @@
+# obsidian_auto_notes
+支持基于剪切板以及AI会话mcp调用自动生成obsidian笔记
