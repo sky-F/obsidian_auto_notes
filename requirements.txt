@@ -1,0 +1,7 @@
+mcp
+pyperclip
+pystray
+Pillow
+markdown
+summa
+win10toast
