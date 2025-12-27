@@ -1,7 +1,9 @@
-mcp
-pyperclip
-pystray
-Pillow
-markdown
-summa
-win10toast
+mcp>=1.0.0
+pyperclip>=1.8.2
+PyYAML>=6.0
+openai>=1.0.0
+transformers>=4.30.0
+torch>=2.0.0
+jieba>=0.42.1
+colorlog>=6.7.0
+PyQt5>=5.15.0

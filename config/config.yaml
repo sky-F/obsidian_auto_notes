@@ -1,0 +1,29 @@
+logging:
+  file: ./logs/app.log
+  level: INFO
+mode:
+  clipboard:
+    check_interval: 1
+    min_length: 50
+  mcp:
+    keywords:
+    - 保存笔记
+    - 记录对话
+    - 创建笔记
+    port: 3000
+  type: hybrid
+obsidian:
+  default_folder: AI对话
+  naming_rule: '{date}_{title}'
+  vault_path: D:/my_files/sky_knowledge
+summary:
+  ai:
+    api_key: ${OPENAI_API_KEY}
+    base_url: ''
+    max_length: 200
+    model: gpt-3.5-turbo
+    provider: openai
+  method: offline
+  offline:
+    algorithm: textrank
+    model_path: ./models/bert-base-chinese

@@ -1,0 +1,593 @@
+2025-12-26 23:34:50,565 - src.obsidian_writer - INFO - Obsidian 写入器初始化，仓库路径: D:\my_files\sky_knowledge
+2025-12-26 23:34:50,565 - src.summarizer.ai - ERROR - 未安装 openai 库，请运行: pip install openai
+2025-12-26 23:34:50,566 - src.summary_manager - INFO - 摘要生成器初始化完成，模式: hybrid
+2025-12-26 23:34:50,566 - src.clipboard_monitor - INFO - 剪贴板监听器初始化完成，检查间隔: 1s, 最小长度: 50
+2025-12-26 23:34:50,566 - __main__ - INFO - Obsidian 笔记助手初始化完成，运行模式: manual
+2025-12-26 23:34:50,566 - __main__ - INFO - 启动手动模式...
+2025-12-26 23:37:43,914 - src.obsidian_writer - INFO - Obsidian 写入器初始化，仓库路径: D:\my_files\sky_knowledge
+2025-12-26 23:37:44,366 - src.summarizer.ai - INFO - OpenAI 客户端初始化成功，模型: gpt-3.5-turbo
+2025-12-26 23:37:44,367 - src.summary_manager - INFO - 摘要生成器初始化完成，模式: hybrid
+2025-12-26 23:37:44,367 - src.clipboard_monitor - INFO - 剪贴板监听器初始化完成，检查间隔: 1s, 最小长度: 50
+2025-12-26 23:37:44,367 - __main__ - INFO - Obsidian 笔记助手初始化完成，运行模式: clipboard
+2025-12-26 23:37:44,367 - __main__ - INFO - 启动剪贴板监听模式...
+2025-12-26 23:37:44,432 - src.clipboard_monitor - INFO - 剪贴板监听已启动
+2025-12-26 23:37:44,432 - __main__ - INFO - 剪贴板监听已启动，按 Ctrl+C 停止...
+2025-12-26 23:38:07,465 - src.clipboard_monitor - INFO - 检测到新剪贴板内容，长度: 939 字符
+2025-12-26 23:38:07,465 - __main__ - INFO - 检测到新内容: 939 字符
+2025-12-26 23:38:07,466 - src.note_generator - INFO - 笔记生成成功: 这是 Windows 系统的编码问题。让我帮你解决：, 来源: clipboard, 长度: 939 字符
+2025-12-26 23:38:07,721 - openai._base_client - INFO - Retrying request to /chat/completions in 0.453543 seconds
+2025-12-26 23:38:08,176 - openai._base_client - INFO - Retrying request to /chat/completions in 0.827906 seconds
+2025-12-26 23:38:09,004 - src.summarizer.ai - ERROR - AI 摘要生成失败: Connection error.
+2025-12-26 23:38:09,004 - src.summary_manager - INFO - 混合模式：使用 AI 摘要
+2025-12-26 23:38:09,005 - __main__ - INFO - 摘要生成成功
+2025-12-26 23:38:09,005 - src.obsidian_writer - INFO - 笔记写入成功: D:\my_files\sky_knowledge\AI对话\2025-12-26_这是 Windows 系统的编码问题。让我帮你解决：.md
+2025-12-26 23:38:09,005 - __main__ - INFO - 笔记创建成功: D:\my_files\sky_knowledge\AI对话\2025-12-26_这是 Windows 系统的编码问题。让我帮你解决：.md
+2025-12-26 23:39:19,111 - src.clipboard_monitor - INFO - 检测到新剪贴板内容，长度: 1.7 千字符
+2025-12-26 23:39:19,112 - __main__ - INFO - 检测到新内容: 1.7 千字符
+2025-12-26 23:39:19,112 - src.note_generator - INFO - 笔记生成成功: (.venv) PS D:\my_files\2025\LLM-Trae\obsidian_auto..., 来源: clipboard, 长度: 1.7 千字符
+2025-12-26 23:39:19,114 - openai._base_client - INFO - Retrying request to /chat/completions in 0.422136 seconds
+2025-12-26 23:39:19,537 - openai._base_client - INFO - Retrying request to /chat/completions in 0.898264 seconds
+2025-12-26 23:39:20,436 - src.summarizer.ai - ERROR - AI 摘要生成失败: Connection error.
+2025-12-26 23:39:20,437 - src.summary_manager - INFO - 混合模式：使用 AI 摘要
+2025-12-26 23:39:20,437 - __main__ - INFO - 摘要生成成功
+2025-12-26 23:39:20,439 - src.obsidian_writer - INFO - 笔记写入成功: D:\my_files\sky_knowledge\AI对话\2025-12-26_(.venv) PS D__my_files_2025_LLM-Trae_obsidian_auto.md
+2025-12-26 23:39:20,439 - __main__ - INFO - 笔记创建成功: D:\my_files\sky_knowledge\AI对话\2025-12-26_(.venv) PS D__my_files_2025_LLM-Trae_obsidian_auto.md
+2025-12-26 23:39:23,824 - __main__ - INFO - 用户中断，停止剪贴板监听...
+2025-12-26 23:39:24,441 - src.clipboard_monitor - INFO - 剪贴板监听已停止
+2025-12-26 23:53:11,988 - src.obsidian_writer - INFO - Obsidian 写入器初始化，仓库路径: D:\my_files\sky_knowledge
+2025-12-26 23:53:11,989 - src.summarizer.ai - ERROR - 未安装 openai 库，请运行: pip install openai
+2025-12-26 23:53:11,989 - src.summary_manager - INFO - 摘要生成器初始化完成，模式: hybrid
+2025-12-26 23:53:11,989 - src.clipboard_monitor - INFO - 剪贴板监听器初始化完成，检查间隔: 1s, 最小长度: 50
+2025-12-26 23:53:11,989 - __main__ - INFO - Obsidian 笔记助手初始化完成，运行模式: tray
+2025-12-26 23:53:11,989 - __main__ - INFO - 启动托盘模式...
+2025-12-26 23:53:12,259 - src.obsidian_writer - INFO - Obsidian 写入器初始化，仓库路径: D:\my_files\sky_knowledge
+2025-12-26 23:53:12,260 - src.summarizer.ai - ERROR - 未安装 openai 库，请运行: pip install openai
+2025-12-26 23:53:12,261 - src.summary_manager - INFO - 摘要生成器初始化完成，模式: hybrid
+2025-12-26 23:53:12,261 - src.clipboard_monitor - INFO - 剪贴板监听器初始化完成，检查间隔: 1s, 最小长度: 50
+2025-12-26 23:53:12,262 - __main__ - ERROR - 托盘应用运行错误: arguments did not match any overloaded call:
+  QAction(parent: Optional[QObject] = None): argument 1 has unexpected type 'str'
+  QAction(text: Optional[str], parent: Optional[QObject] = None): argument 2 has unexpected type 'TrayApp'
+  QAction(icon: QIcon, text: Optional[str], parent: Optional[QObject] = None): argument 1 has unexpected type 'str'
+2025-12-26 23:53:52,926 - src.obsidian_writer - INFO - Obsidian 写入器初始化，仓库路径: D:\my_files\sky_knowledge
+2025-12-26 23:53:52,927 - src.summarizer.ai - ERROR - 未安装 openai 库，请运行: pip install openai
+2025-12-26 23:53:52,927 - src.summary_manager - INFO - 摘要生成器初始化完成，模式: hybrid
+2025-12-26 23:53:52,927 - src.clipboard_monitor - INFO - 剪贴板监听器初始化完成，检查间隔: 1s, 最小长度: 50
+2025-12-26 23:53:52,927 - __main__ - INFO - Obsidian 笔记助手初始化完成，运行模式: tray
+2025-12-26 23:53:52,927 - __main__ - INFO - 启动托盘模式...
+2025-12-26 23:53:52,941 - src.obsidian_writer - INFO - Obsidian 写入器初始化，仓库路径: D:\my_files\sky_knowledge
+2025-12-26 23:53:52,942 - src.summarizer.ai - ERROR - 未安装 openai 库，请运行: pip install openai
+2025-12-26 23:53:52,942 - src.summary_manager - INFO - 摘要生成器初始化完成，模式: hybrid
+2025-12-26 23:53:52,942 - src.clipboard_monitor - INFO - 剪贴板监听器初始化完成，检查间隔: 1s, 最小长度: 50
+2025-12-26 23:53:53,625 - ui.tray_app - INFO - 托盘应用已启动
+2025-12-26 23:54:30,644 - src.obsidian_writer - INFO - Obsidian 写入器初始化，仓库路径: D:\my_files\sky_knowledge
+2025-12-26 23:54:31,086 - src.summarizer.ai - INFO - OpenAI 客户端初始化成功，模型: gpt-3.5-turbo
+2025-12-26 23:54:31,086 - src.summary_manager - INFO - 摘要生成器初始化完成，模式: hybrid
+2025-12-26 23:54:31,086 - src.clipboard_monitor - INFO - 剪贴板监听器初始化完成，检查间隔: 1s, 最小长度: 50
+2025-12-26 23:54:31,086 - __main__ - INFO - Obsidian 笔记助手初始化完成，运行模式: tray
+2025-12-26 23:54:31,086 - __main__ - INFO - 启动托盘模式...
+2025-12-26 23:54:31,100 - src.obsidian_writer - INFO - Obsidian 写入器初始化，仓库路径: D:\my_files\sky_knowledge
+2025-12-26 23:54:31,532 - src.summarizer.ai - INFO - OpenAI 客户端初始化成功，模型: gpt-3.5-turbo
+2025-12-26 23:54:31,533 - src.summary_manager - INFO - 摘要生成器初始化完成，模式: hybrid
+2025-12-26 23:54:31,533 - src.clipboard_monitor - INFO - 剪贴板监听器初始化完成，检查间隔: 1s, 最小长度: 50
+2025-12-26 23:54:31,945 - ui.tray_app - INFO - 托盘应用已启动
+2025-12-26 23:57:17,556 - src.obsidian_writer - INFO - Obsidian 写入器初始化，仓库路径: D:\my_files\sky_knowledge
+2025-12-26 23:57:17,556 - src.summarizer.ai - ERROR - 未安装 openai 库，请运行: pip install openai
+2025-12-26 23:57:17,557 - src.summary_manager - INFO - 摘要生成器初始化完成，模式: hybrid
+2025-12-26 23:57:17,557 - src.clipboard_monitor - INFO - 剪贴板监听器初始化完成，检查间隔: 1s, 最小长度: 50
+2025-12-26 23:57:17,557 - __main__ - INFO - Obsidian 笔记助手初始化完成，运行模式: tray
+2025-12-26 23:57:17,557 - __main__ - INFO - 启动托盘模式...
+2025-12-26 23:57:17,572 - src.obsidian_writer - INFO - Obsidian 写入器初始化，仓库路径: D:\my_files\sky_knowledge
+2025-12-26 23:57:17,573 - src.summarizer.ai - ERROR - 未安装 openai 库，请运行: pip install openai
+2025-12-26 23:57:17,573 - src.summary_manager - INFO - 摘要生成器初始化完成，模式: hybrid
+2025-12-26 23:57:17,573 - src.clipboard_monitor - INFO - 剪贴板监听器初始化完成，检查间隔: 1s, 最小长度: 50
+2025-12-26 23:57:17,936 - ui.tray_app - INFO - 托盘应用已启动
+2025-12-26 23:57:50,782 - src.obsidian_writer - INFO - Obsidian 写入器初始化，仓库路径: D:\my_files\sky_knowledge
+2025-12-26 23:57:51,230 - src.summarizer.ai - INFO - OpenAI 客户端初始化成功，模型: gpt-3.5-turbo
+2025-12-26 23:57:51,231 - src.summary_manager - INFO - 摘要生成器初始化完成，模式: hybrid
+2025-12-26 23:57:51,231 - src.clipboard_monitor - INFO - 剪贴板监听器初始化完成，检查间隔: 1s, 最小长度: 50
+2025-12-26 23:57:51,231 - __main__ - INFO - Obsidian 笔记助手初始化完成，运行模式: tray
+2025-12-26 23:57:51,231 - __main__ - INFO - 启动托盘模式...
+2025-12-26 23:57:51,249 - src.obsidian_writer - INFO - Obsidian 写入器初始化，仓库路径: D:\my_files\sky_knowledge
+2025-12-26 23:57:51,690 - src.summarizer.ai - INFO - OpenAI 客户端初始化成功，模型: gpt-3.5-turbo
+2025-12-26 23:57:51,691 - src.summary_manager - INFO - 摘要生成器初始化完成，模式: hybrid
+2025-12-26 23:57:51,691 - src.clipboard_monitor - INFO - 剪贴板监听器初始化完成，检查间隔: 1s, 最小长度: 50
+2025-12-26 23:57:52,027 - ui.tray_app - INFO - 托盘应用已启动
+2025-12-26 23:57:55,672 - src.obsidian_writer - INFO - 找到 10 个笔记
+2025-12-26 23:57:55,673 - ui.notes_list_window - INFO - 加载了 10 个笔记
+2025-12-26 23:57:59,683 - src.obsidian_writer - INFO - 找到 10 个笔记
+2025-12-26 23:57:59,684 - ui.notes_list_window - INFO - 加载了 10 个笔记
+2025-12-26 23:58:00,681 - src.obsidian_writer - INFO - 找到 10 个笔记
+2025-12-26 23:58:00,682 - ui.notes_list_window - INFO - 加载了 10 个笔记
+2025-12-26 23:58:01,330 - src.obsidian_writer - INFO - 找到 10 个笔记
+2025-12-26 23:58:01,330 - ui.notes_list_window - INFO - 加载了 10 个笔记
+2025-12-26 23:58:02,179 - src.obsidian_writer - INFO - 找到 10 个笔记
+2025-12-26 23:58:02,180 - ui.notes_list_window - INFO - 加载了 10 个笔记
+2025-12-26 23:58:04,100 - src.clipboard_monitor - INFO - 剪贴板监听已启动
+2025-12-26 23:58:08,108 - src.clipboard_monitor - INFO - 剪贴板监听已停止
+2025-12-26 23:58:14,573 - src.obsidian_writer - INFO - 找到 10 个笔记
+2025-12-26 23:58:14,573 - ui.notes_list_window - INFO - 加载了 10 个笔记
+2025-12-27 00:00:14,874 - src.obsidian_writer - INFO - Obsidian 写入器初始化，仓库路径: D:\my_files\sky_knowledge
+2025-12-27 00:00:14,874 - src.summarizer.ai - ERROR - 未安装 openai 库，请运行: pip install openai
+2025-12-27 00:00:14,874 - src.summary_manager - INFO - 摘要生成器初始化完成，模式: hybrid
+2025-12-27 00:00:14,875 - src.clipboard_monitor - INFO - 剪贴板监听器初始化完成，检查间隔: 1s, 最小长度: 50
+2025-12-27 00:00:14,875 - __main__ - INFO - Obsidian 笔记助手初始化完成，运行模式: tray
+2025-12-27 00:00:14,875 - __main__ - INFO - 启动托盘模式...
+2025-12-27 00:00:14,886 - src.obsidian_writer - INFO - Obsidian 写入器初始化，仓库路径: D:\my_files\sky_knowledge
+2025-12-27 00:00:14,886 - src.summarizer.ai - ERROR - 未安装 openai 库，请运行: pip install openai
+2025-12-27 00:00:14,886 - src.summary_manager - INFO - 摘要生成器初始化完成，模式: hybrid
+2025-12-27 00:00:14,887 - src.clipboard_monitor - INFO - 剪贴板监听器初始化完成，检查间隔: 1s, 最小长度: 50
+2025-12-27 00:00:14,887 - __main__ - ERROR - 托盘应用运行错误: arguments did not match any overloaded call:
+  QAction(parent: Optional[QObject] = None): argument 1 has unexpected type 'str'
+  QAction(text: Optional[str], parent: Optional[QObject] = None): argument 2 has unexpected type 'TrayApp'
+  QAction(icon: QIcon, text: Optional[str], parent: Optional[QObject] = None): argument 1 has unexpected type 'str'
+2025-12-27 00:00:42,086 - src.obsidian_writer - INFO - Obsidian 写入器初始化，仓库路径: D:\my_files\sky_knowledge
+2025-12-27 00:00:42,087 - src.summarizer.ai - ERROR - 未安装 openai 库，请运行: pip install openai
+2025-12-27 00:00:42,087 - src.summary_manager - INFO - 摘要生成器初始化完成，模式: hybrid
+2025-12-27 00:00:42,087 - src.clipboard_monitor - INFO - 剪贴板监听器初始化完成，检查间隔: 1s, 最小长度: 50
+2025-12-27 00:00:42,087 - __main__ - INFO - Obsidian 笔记助手初始化完成，运行模式: tray
+2025-12-27 00:00:42,087 - __main__ - INFO - 启动托盘模式...
+2025-12-27 00:00:42,100 - src.obsidian_writer - INFO - Obsidian 写入器初始化，仓库路径: D:\my_files\sky_knowledge
+2025-12-27 00:00:42,101 - src.summarizer.ai - ERROR - 未安装 openai 库，请运行: pip install openai
+2025-12-27 00:00:42,101 - src.summary_manager - INFO - 摘要生成器初始化完成，模式: hybrid
+2025-12-27 00:00:42,101 - src.clipboard_monitor - INFO - 剪贴板监听器初始化完成，检查间隔: 1s, 最小长度: 50
+2025-12-27 00:00:42,378 - ui.tray_app - INFO - 托盘应用已启动
+2025-12-27 00:03:44,922 - src.obsidian_writer - INFO - Obsidian 写入器初始化，仓库路径: D:\my_files\sky_knowledge
+2025-12-27 00:03:45,382 - src.summarizer.ai - INFO - OpenAI 客户端初始化成功，模型: gpt-3.5-turbo
+2025-12-27 00:03:45,382 - src.summary_manager - INFO - 摘要生成器初始化完成，模式: hybrid
+2025-12-27 00:03:45,382 - src.clipboard_monitor - INFO - 剪贴板监听器初始化完成，检查间隔: 1s, 最小长度: 50
+2025-12-27 00:03:45,382 - __main__ - INFO - Obsidian 笔记助手初始化完成，运行模式: tray
+2025-12-27 00:03:45,383 - __main__ - INFO - 启动托盘模式...
+2025-12-27 00:03:45,398 - src.obsidian_writer - INFO - Obsidian 写入器初始化，仓库路径: D:\my_files\sky_knowledge
+2025-12-27 00:03:45,897 - src.summarizer.ai - INFO - OpenAI 客户端初始化成功，模型: gpt-3.5-turbo
+2025-12-27 00:03:45,897 - src.summary_manager - INFO - 摘要生成器初始化完成，模式: hybrid
+2025-12-27 00:03:45,897 - src.clipboard_monitor - INFO - 剪贴板监听器初始化完成，检查间隔: 1s, 最小长度: 50
+2025-12-27 00:03:46,238 - ui.tray_app - INFO - 托盘应用已启动
+2025-12-27 00:03:52,917 - src.obsidian_writer - INFO - 找到 10 个笔记
+2025-12-27 00:03:52,918 - ui.notes_list_window - INFO - 加载了 10 个笔记
+2025-12-27 00:05:21,303 - src.obsidian_writer - INFO - Obsidian 写入器初始化，仓库路径: D:\my_files\sky_knowledge
+2025-12-27 00:05:21,303 - src.summarizer.ai - ERROR - 未安装 openai 库，请运行: pip install openai
+2025-12-27 00:05:21,303 - src.summary_manager - INFO - 摘要生成器初始化完成，模式: hybrid
+2025-12-27 00:05:21,304 - src.clipboard_monitor - INFO - 剪贴板监听器初始化完成，检查间隔: 1s, 最小长度: 50
+2025-12-27 00:05:21,304 - __main__ - INFO - Obsidian 笔记助手初始化完成，运行模式: tray
+2025-12-27 00:05:21,304 - __main__ - INFO - 启动托盘模式...
+2025-12-27 00:05:21,321 - src.obsidian_writer - INFO - Obsidian 写入器初始化，仓库路径: D:\my_files\sky_knowledge
+2025-12-27 00:05:21,322 - src.summarizer.ai - ERROR - 未安装 openai 库，请运行: pip install openai
+2025-12-27 00:05:21,322 - src.summary_manager - INFO - 摘要生成器初始化完成，模式: hybrid
+2025-12-27 00:05:21,322 - src.clipboard_monitor - INFO - 剪贴板监听器初始化完成，检查间隔: 1s, 最小长度: 50
+2025-12-27 00:05:21,659 - ui.tray_app - INFO - 托盘应用已启动
+2025-12-27 00:06:23,018 - src.obsidian_writer - INFO - Obsidian 写入器初始化，仓库路径: D:\my_files\sky_knowledge
+2025-12-27 00:06:23,473 - src.summarizer.ai - INFO - OpenAI 客户端初始化成功，模型: gpt-3.5-turbo
+2025-12-27 00:06:23,473 - src.summary_manager - INFO - 摘要生成器初始化完成，模式: hybrid
+2025-12-27 00:06:23,473 - src.clipboard_monitor - INFO - 剪贴板监听器初始化完成，检查间隔: 1s, 最小长度: 50
+2025-12-27 00:06:23,473 - __main__ - INFO - Obsidian 笔记助手初始化完成，运行模式: tray
+2025-12-27 00:06:23,473 - __main__ - INFO - 启动托盘模式...
+2025-12-27 00:06:23,499 - src.obsidian_writer - INFO - Obsidian 写入器初始化，仓库路径: D:\my_files\sky_knowledge
+2025-12-27 00:06:23,945 - src.summarizer.ai - INFO - OpenAI 客户端初始化成功，模型: gpt-3.5-turbo
+2025-12-27 00:06:23,945 - src.summary_manager - INFO - 摘要生成器初始化完成，模式: hybrid
+2025-12-27 00:06:23,945 - src.clipboard_monitor - INFO - 剪贴板监听器初始化完成，检查间隔: 1s, 最小长度: 50
+2025-12-27 00:06:24,264 - ui.tray_app - INFO - 托盘应用已启动
+2025-12-27 00:06:27,206 - src.obsidian_writer - INFO - 找到 10 个笔记
+2025-12-27 00:06:27,206 - ui.notes_list_window - INFO - 加载了 10 个笔记
+2025-12-27 00:08:39,251 - src.obsidian_writer - INFO - Obsidian 写入器初始化，仓库路径: D:\my_files\sky_knowledge
+2025-12-27 00:08:39,253 - src.summarizer.ai - ERROR - 未安装 openai 库，请运行: pip install openai
+2025-12-27 00:08:39,253 - src.summary_manager - INFO - 摘要生成器初始化完成，模式: hybrid
+2025-12-27 00:08:39,253 - src.clipboard_monitor - INFO - 剪贴板监听器初始化完成，检查间隔: 1s, 最小长度: 50
+2025-12-27 00:08:39,253 - __main__ - INFO - Obsidian 笔记助手初始化完成，运行模式: tray
+2025-12-27 00:08:39,254 - __main__ - INFO - 启动托盘模式...
+2025-12-27 00:08:39,270 - src.obsidian_writer - INFO - Obsidian 写入器初始化，仓库路径: D:\my_files\sky_knowledge
+2025-12-27 00:08:39,271 - src.summarizer.ai - ERROR - 未安装 openai 库，请运行: pip install openai
+2025-12-27 00:08:39,271 - src.summary_manager - INFO - 摘要生成器初始化完成，模式: hybrid
+2025-12-27 00:08:39,271 - src.clipboard_monitor - INFO - 剪贴板监听器初始化完成，检查间隔: 1s, 最小长度: 50
+2025-12-27 00:08:39,600 - ui.tray_app - INFO - 托盘应用已启动
+2025-12-27 00:08:51,156 - src.obsidian_writer - INFO - 找到 10 个笔记
+2025-12-27 00:08:51,156 - ui.notes_list_window - INFO - 加载了 10 个笔记
+2025-12-27 00:08:56,190 - src.clipboard_monitor - INFO - 剪贴板监听已启动
+2025-12-27 00:09:04,204 - src.clipboard_monitor - INFO - 剪贴板监听已停止
+2025-12-27 00:09:06,346 - src.obsidian_writer - INFO - 找到 10 个笔记
+2025-12-27 00:09:06,346 - ui.notes_list_window - INFO - 加载了 10 个笔记
+2025-12-27 00:09:07,076 - src.obsidian_writer - INFO - 找到 10 个笔记
+2025-12-27 00:09:07,076 - ui.notes_list_window - INFO - 加载了 10 个笔记
+2025-12-27 00:09:07,544 - src.obsidian_writer - INFO - 找到 10 个笔记
+2025-12-27 00:09:07,544 - ui.notes_list_window - INFO - 加载了 10 个笔记
+2025-12-27 00:09:07,909 - src.obsidian_writer - INFO - 找到 10 个笔记
+2025-12-27 00:09:07,909 - ui.notes_list_window - INFO - 加载了 10 个笔记
+2025-12-27 00:10:35,730 - src.obsidian_writer - INFO - Obsidian 写入器初始化，仓库路径: D:\my_files\sky_knowledge
+2025-12-27 00:10:35,731 - src.summarizer.ai - ERROR - 未安装 openai 库，请运行: pip install openai
+2025-12-27 00:10:35,731 - src.summary_manager - INFO - 摘要生成器初始化完成，模式: hybrid
+2025-12-27 00:10:35,731 - src.clipboard_monitor - INFO - 剪贴板监听器初始化完成，检查间隔: 1s, 最小长度: 50
+2025-12-27 00:10:35,731 - __main__ - INFO - Obsidian 笔记助手初始化完成，运行模式: tray
+2025-12-27 00:10:35,732 - __main__ - INFO - 启动托盘模式...
+2025-12-27 00:10:35,748 - src.obsidian_writer - INFO - Obsidian 写入器初始化，仓库路径: D:\my_files\sky_knowledge
+2025-12-27 00:10:35,748 - src.summarizer.ai - ERROR - 未安装 openai 库，请运行: pip install openai
+2025-12-27 00:10:35,749 - src.summary_manager - INFO - 摘要生成器初始化完成，模式: hybrid
+2025-12-27 00:10:35,749 - src.clipboard_monitor - INFO - 剪贴板监听器初始化完成，检查间隔: 1s, 最小长度: 50
+2025-12-27 00:10:36,102 - ui.tray_app - INFO - 菜单项: 创建笔记
+2025-12-27 00:10:36,102 - ui.tray_app - INFO - 菜单项: 列出笔记
+2025-12-27 00:10:36,103 - ui.tray_app - INFO - 菜单项: 读取笔记
+2025-12-27 00:10:36,103 - ui.tray_app - INFO - 菜单项: 搜索笔记
+2025-12-27 00:10:36,103 - ui.tray_app - INFO - 菜单分隔符 1
+2025-12-27 00:10:36,103 - ui.tray_app - INFO - 菜单项: 测试 AI 连接
+2025-12-27 00:10:36,103 - ui.tray_app - INFO - 菜单项: 设置仓库路径
+2025-12-27 00:10:36,103 - ui.tray_app - INFO - 菜单项: 配置设置
+2025-12-27 00:10:36,103 - ui.tray_app - INFO - 菜单分隔符 2
+2025-12-27 00:10:36,103 - ui.tray_app - INFO - 菜单项: 启动剪贴板监听
+2025-12-27 00:10:36,103 - ui.tray_app - INFO - 菜单分隔符 3
+2025-12-27 00:10:36,104 - ui.tray_app - INFO - 菜单项: 退出
+2025-12-27 00:10:36,104 - ui.tray_app - INFO - 菜单创建完成，菜单项数量: 12
+2025-12-27 00:10:36,107 - ui.tray_app - INFO - 托盘应用已启动
+2025-12-27 00:10:52,850 - src.obsidian_writer - INFO - 找到 10 个笔记
+2025-12-27 00:10:52,850 - ui.notes_list_window - INFO - 加载了 10 个笔记
+2025-12-27 00:10:53,466 - src.obsidian_writer - INFO - 找到 10 个笔记
+2025-12-27 00:10:53,467 - ui.notes_list_window - INFO - 加载了 10 个笔记
+2025-12-27 00:13:57,930 - src.obsidian_writer - INFO - Obsidian 写入器初始化，仓库路径: D:\my_files\sky_knowledge
+2025-12-27 00:13:57,931 - src.summarizer.ai - ERROR - 未安装 openai 库，请运行: pip install openai
+2025-12-27 00:13:57,931 - src.summary_manager - INFO - 摘要生成器初始化完成，模式: hybrid
+2025-12-27 00:13:57,931 - src.clipboard_monitor - INFO - 剪贴板监听器初始化完成，检查间隔: 1s, 最小长度: 50
+2025-12-27 00:13:57,931 - __main__ - INFO - Obsidian 笔记助手初始化完成，运行模式: tray
+2025-12-27 00:13:57,932 - __main__ - INFO - 启动托盘模式...
+2025-12-27 00:13:57,948 - src.obsidian_writer - INFO - Obsidian 写入器初始化，仓库路径: D:\my_files\sky_knowledge
+2025-12-27 00:13:57,949 - src.summarizer.ai - ERROR - 未安装 openai 库，请运行: pip install openai
+2025-12-27 00:13:57,949 - src.summary_manager - INFO - 摘要生成器初始化完成，模式: hybrid
+2025-12-27 00:13:57,949 - src.clipboard_monitor - INFO - 剪贴板监听器初始化完成，检查间隔: 1s, 最小长度: 50
+2025-12-27 00:13:58,325 - ui.tray_app - INFO - 菜单项: 创建笔记
+2025-12-27 00:13:58,326 - ui.tray_app - INFO - 菜单项: 列出笔记
+2025-12-27 00:13:58,326 - ui.tray_app - INFO - 菜单项: 读取笔记
+2025-12-27 00:13:58,326 - ui.tray_app - INFO - 菜单项: 搜索笔记
+2025-12-27 00:13:58,327 - ui.tray_app - INFO - 菜单分隔符 1
+2025-12-27 00:13:58,327 - ui.tray_app - INFO - 菜单项: 测试 AI 连接
+2025-12-27 00:13:58,327 - ui.tray_app - INFO - 菜单项: 设置仓库路径
+2025-12-27 00:13:58,328 - ui.tray_app - INFO - 菜单项: 配置设置
+2025-12-27 00:13:58,328 - ui.tray_app - INFO - 菜单分隔符 2
+2025-12-27 00:13:58,328 - ui.tray_app - INFO - 菜单项: 启动剪贴板监听
+2025-12-27 00:13:58,329 - ui.tray_app - INFO - 菜单分隔符 3
+2025-12-27 00:13:58,329 - ui.tray_app - INFO - 菜单项: 退出
+2025-12-27 00:13:58,329 - ui.tray_app - INFO - 菜单创建完成，菜单项数量: 12
+2025-12-27 00:13:58,330 - ui.tray_app - INFO - 菜单对象: <PyQt5.QtWidgets.QMenu object at 0x000001BC64982D50>
+2025-12-27 00:13:58,330 - ui.tray_app - INFO - 托盘图标对象: <PyQt5.QtWidgets.QSystemTrayIcon object at 0x000001BC64982E70>
+2025-12-27 00:13:58,330 - ui.tray_app - INFO - 托盘应用已启动
+2025-12-27 00:14:13,747 - ui.tray_app - INFO - 托盘图标被激活，原因: 1
+2025-12-27 00:14:13,747 - ui.tray_app - INFO - 右键点击，手动显示菜单
+2025-12-27 00:14:27,786 - ui.tray_app - INFO - 托盘图标被激活，原因: 3
+2025-12-27 00:14:27,876 - ui.tray_app - INFO - 托盘图标被激活，原因: 2
+2025-12-27 00:14:27,879 - src.obsidian_writer - INFO - 找到 10 个笔记
+2025-12-27 00:14:27,879 - ui.notes_list_window - INFO - 加载了 10 个笔记
+2025-12-27 00:14:29,156 - ui.tray_app - INFO - 托盘图标被激活，原因: 1
+2025-12-27 00:14:29,156 - ui.tray_app - INFO - 右键点击，手动显示菜单
+2025-12-27 00:14:47,625 - ui.tray_app - INFO - 托盘图标被激活，原因: 1
+2025-12-27 00:14:47,625 - ui.tray_app - INFO - 右键点击，手动显示菜单
+2025-12-27 00:15:56,029 - src.obsidian_writer - INFO - Obsidian 写入器初始化，仓库路径: D:\my_files\sky_knowledge
+2025-12-27 00:15:56,030 - src.summarizer.ai - ERROR - 未安装 openai 库，请运行: pip install openai
+2025-12-27 00:15:56,030 - src.summary_manager - INFO - 摘要生成器初始化完成，模式: hybrid
+2025-12-27 00:15:56,030 - src.clipboard_monitor - INFO - 剪贴板监听器初始化完成，检查间隔: 1s, 最小长度: 50
+2025-12-27 00:15:56,030 - __main__ - INFO - Obsidian 笔记助手初始化完成，运行模式: tray
+2025-12-27 00:15:56,031 - __main__ - INFO - 启动托盘模式...
+2025-12-27 00:15:56,046 - src.obsidian_writer - INFO - Obsidian 写入器初始化，仓库路径: D:\my_files\sky_knowledge
+2025-12-27 00:15:56,046 - src.summarizer.ai - ERROR - 未安装 openai 库，请运行: pip install openai
+2025-12-27 00:15:56,046 - src.summary_manager - INFO - 摘要生成器初始化完成，模式: hybrid
+2025-12-27 00:15:56,046 - src.clipboard_monitor - INFO - 剪贴板监听器初始化完成，检查间隔: 1s, 最小长度: 50
+2025-12-27 00:15:56,416 - ui.tray_app - INFO - 菜单项: 创建笔记
+2025-12-27 00:15:56,416 - ui.tray_app - INFO - 菜单项: 列出笔记
+2025-12-27 00:15:56,417 - ui.tray_app - INFO - 菜单项: 读取笔记
+2025-12-27 00:15:56,417 - ui.tray_app - INFO - 菜单项: 搜索笔记
+2025-12-27 00:15:56,417 - ui.tray_app - INFO - 菜单分隔符 1
+2025-12-27 00:15:56,417 - ui.tray_app - INFO - 菜单项: 测试 AI 连接
+2025-12-27 00:15:56,417 - ui.tray_app - INFO - 菜单项: 设置仓库路径
+2025-12-27 00:15:56,417 - ui.tray_app - INFO - 菜单项: 配置设置
+2025-12-27 00:15:56,417 - ui.tray_app - INFO - 菜单分隔符 2
+2025-12-27 00:15:56,417 - ui.tray_app - INFO - 菜单项: 启动剪贴板监听
+2025-12-27 00:15:56,417 - ui.tray_app - INFO - 菜单分隔符 3
+2025-12-27 00:15:56,417 - ui.tray_app - INFO - 菜单项: 退出
+2025-12-27 00:15:56,418 - ui.tray_app - INFO - 菜单创建完成，菜单项数量: 12
+2025-12-27 00:15:56,418 - ui.tray_app - INFO - 菜单对象: <PyQt5.QtWidgets.QMenu object at 0x000001A729652D50>
+2025-12-27 00:15:56,418 - ui.tray_app - INFO - 托盘图标对象: <PyQt5.QtWidgets.QSystemTrayIcon object at 0x000001A729652E70>
+2025-12-27 00:15:56,418 - ui.tray_app - INFO - 托盘应用已启动
+2025-12-27 00:16:10,425 - ui.tray_app - INFO - 托盘图标被激活，原因: 1
+2025-12-27 00:16:10,425 - ui.tray_app - INFO - 右键点击，手动显示菜单
+2025-12-27 00:16:10,425 - ui.tray_app - INFO - 鼠标位置: PyQt5.QtCore.QPoint(2086, 1279)
+2025-12-27 00:16:14,974 - ui.tray_app - INFO - 托盘图标被激活，原因: 1
+2025-12-27 00:16:14,974 - ui.tray_app - INFO - 右键点击，手动显示菜单
+2025-12-27 00:16:14,974 - ui.tray_app - INFO - 鼠标位置: PyQt5.QtCore.QPoint(2075, 1270)
+2025-12-27 00:16:18,016 - ui.tray_app - INFO - 托盘图标被激活，原因: 1
+2025-12-27 00:16:18,016 - ui.tray_app - INFO - 右键点击，手动显示菜单
+2025-12-27 00:16:18,016 - ui.tray_app - INFO - 鼠标位置: PyQt5.QtCore.QPoint(2079, 1274)
+2025-12-27 00:16:23,162 - ui.tray_app - INFO - 托盘图标被激活，原因: 1
+2025-12-27 00:16:23,162 - ui.tray_app - INFO - 右键点击，手动显示菜单
+2025-12-27 00:16:23,162 - ui.tray_app - INFO - 鼠标位置: PyQt5.QtCore.QPoint(2155, 1416)
+2025-12-27 00:16:25,158 - src.clipboard_monitor - INFO - 剪贴板监听已启动
+2025-12-27 00:16:28,507 - ui.tray_app - INFO - 托盘图标被激活，原因: 1
+2025-12-27 00:16:28,507 - ui.tray_app - INFO - 右键点击，手动显示菜单
+2025-12-27 00:16:28,507 - ui.tray_app - INFO - 鼠标位置: PyQt5.QtCore.QPoint(2158, 1429)
+2025-12-27 00:16:32,983 - ui.tray_app - INFO - 托盘图标被激活，原因: 1
+2025-12-27 00:16:32,984 - ui.tray_app - INFO - 右键点击，手动显示菜单
+2025-12-27 00:16:32,984 - ui.tray_app - INFO - 鼠标位置: PyQt5.QtCore.QPoint(2156, 1423)
+2025-12-27 00:16:34,192 - src.clipboard_monitor - INFO - 剪贴板监听已停止
+2025-12-27 00:17:08,459 - src.obsidian_writer - INFO - Obsidian 写入器初始化，仓库路径: D:\my_files\sky_knowledge
+2025-12-27 00:17:08,460 - src.summarizer.ai - ERROR - 未安装 openai 库，请运行: pip install openai
+2025-12-27 00:17:08,460 - src.summary_manager - INFO - 摘要生成器初始化完成，模式: hybrid
+2025-12-27 00:17:08,460 - src.clipboard_monitor - INFO - 剪贴板监听器初始化完成，检查间隔: 1s, 最小长度: 50
+2025-12-27 00:17:08,460 - __main__ - INFO - Obsidian 笔记助手初始化完成，运行模式: tray
+2025-12-27 00:17:08,460 - __main__ - INFO - 启动托盘模式...
+2025-12-27 00:17:08,475 - src.obsidian_writer - INFO - Obsidian 写入器初始化，仓库路径: D:\my_files\sky_knowledge
+2025-12-27 00:17:08,475 - src.summarizer.ai - ERROR - 未安装 openai 库，请运行: pip install openai
+2025-12-27 00:17:08,476 - src.summary_manager - INFO - 摘要生成器初始化完成，模式: hybrid
+2025-12-27 00:17:08,476 - src.clipboard_monitor - INFO - 剪贴板监听器初始化完成，检查间隔: 1s, 最小长度: 50
+2025-12-27 00:17:08,866 - ui.tray_app - INFO - 菜单项: 创建笔记
+2025-12-27 00:17:08,866 - ui.tray_app - INFO - 菜单项: 列出笔记
+2025-12-27 00:17:08,867 - ui.tray_app - INFO - 菜单项: 读取笔记
+2025-12-27 00:17:08,867 - ui.tray_app - INFO - 菜单项: 搜索笔记
+2025-12-27 00:17:08,867 - ui.tray_app - INFO - 菜单分隔符 1
+2025-12-27 00:17:08,867 - ui.tray_app - INFO - 菜单项: 测试 AI 连接
+2025-12-27 00:17:08,867 - ui.tray_app - INFO - 菜单项: 设置仓库路径
+2025-12-27 00:17:08,868 - ui.tray_app - INFO - 菜单项: 配置设置
+2025-12-27 00:17:08,868 - ui.tray_app - INFO - 菜单分隔符 2
+2025-12-27 00:17:08,868 - ui.tray_app - INFO - 菜单项: 启动剪贴板监听
+2025-12-27 00:17:08,868 - ui.tray_app - INFO - 菜单分隔符 3
+2025-12-27 00:17:08,868 - ui.tray_app - INFO - 菜单项: 退出
+2025-12-27 00:17:08,868 - ui.tray_app - INFO - 菜单创建完成，菜单项数量: 12
+2025-12-27 00:17:08,868 - ui.tray_app - INFO - 菜单对象: <PyQt5.QtWidgets.QMenu object at 0x0000027770132D50>
+2025-12-27 00:17:08,868 - ui.tray_app - INFO - 托盘图标对象: <PyQt5.QtWidgets.QSystemTrayIcon object at 0x0000027770132E70>
+2025-12-27 00:17:08,869 - ui.tray_app - INFO - 托盘应用已启动
+2025-12-27 00:17:27,207 - ui.tray_app - INFO - 托盘图标被激活，原因: 1
+2025-12-27 00:17:27,207 - ui.tray_app - INFO - 右键点击，手动显示菜单
+2025-12-27 00:17:27,207 - ui.tray_app - INFO - 鼠标位置: PyQt5.QtCore.QPoint(2155, 1412)
+2025-12-27 00:17:37,115 - ui.tray_app - INFO - 托盘图标被激活，原因: 1
+2025-12-27 00:17:37,116 - ui.tray_app - INFO - 右键点击，手动显示菜单
+2025-12-27 00:17:37,116 - ui.tray_app - INFO - 鼠标位置: PyQt5.QtCore.QPoint(2085, 1273)
+2025-12-27 00:18:28,034 - src.obsidian_writer - INFO - Obsidian 写入器初始化，仓库路径: D:\my_files\sky_knowledge
+2025-12-27 00:18:28,035 - src.summarizer.ai - ERROR - 未安装 openai 库，请运行: pip install openai
+2025-12-27 00:18:28,035 - src.summary_manager - INFO - 摘要生成器初始化完成，模式: hybrid
+2025-12-27 00:18:28,035 - src.clipboard_monitor - INFO - 剪贴板监听器初始化完成，检查间隔: 1s, 最小长度: 50
+2025-12-27 00:18:28,036 - __main__ - INFO - Obsidian 笔记助手初始化完成，运行模式: tray
+2025-12-27 00:18:28,036 - __main__ - INFO - 启动托盘模式...
+2025-12-27 00:18:28,049 - src.obsidian_writer - INFO - Obsidian 写入器初始化，仓库路径: D:\my_files\sky_knowledge
+2025-12-27 00:18:28,049 - src.summarizer.ai - ERROR - 未安装 openai 库，请运行: pip install openai
+2025-12-27 00:18:28,050 - src.summary_manager - INFO - 摘要生成器初始化完成，模式: hybrid
+2025-12-27 00:18:28,050 - src.clipboard_monitor - INFO - 剪贴板监听器初始化完成，检查间隔: 1s, 最小长度: 50
+2025-12-27 00:18:28,429 - ui.tray_app - INFO - 菜单项: 创建笔记
+2025-12-27 00:18:28,429 - ui.tray_app - INFO - 菜单项: 列出笔记
+2025-12-27 00:18:28,429 - ui.tray_app - INFO - 菜单项: 读取笔记
+2025-12-27 00:18:28,430 - ui.tray_app - INFO - 菜单项: 搜索笔记
+2025-12-27 00:18:28,430 - ui.tray_app - INFO - 菜单分隔符 1
+2025-12-27 00:18:28,430 - ui.tray_app - INFO - 菜单项: 测试 AI 连接
+2025-12-27 00:18:28,430 - ui.tray_app - INFO - 菜单项: 设置仓库路径
+2025-12-27 00:18:28,430 - ui.tray_app - INFO - 菜单项: 配置设置
+2025-12-27 00:18:28,430 - ui.tray_app - INFO - 菜单分隔符 2
+2025-12-27 00:18:28,430 - ui.tray_app - INFO - 菜单项: 启动剪贴板监听
+2025-12-27 00:18:28,430 - ui.tray_app - INFO - 菜单分隔符 3
+2025-12-27 00:18:28,430 - ui.tray_app - INFO - 菜单项: 退出
+2025-12-27 00:18:28,431 - ui.tray_app - INFO - 菜单创建完成，菜单项数量: 12
+2025-12-27 00:18:28,431 - ui.tray_app - INFO - 菜单对象: <PyQt5.QtWidgets.QMenu object at 0x000001F78CCC2D50>
+2025-12-27 00:18:28,431 - ui.tray_app - INFO - 托盘图标对象: <PyQt5.QtWidgets.QSystemTrayIcon object at 0x000001F78CCC2E70>
+2025-12-27 00:18:28,431 - ui.tray_app - INFO - 托盘应用已启动
+2025-12-27 00:18:41,830 - ui.tray_app - INFO - 托盘图标被激活，原因: 1
+2025-12-27 00:18:41,830 - ui.tray_app - INFO - 右键点击，手动显示菜单
+2025-12-27 00:18:41,830 - ui.tray_app - INFO - 鼠标位置: PyQt5.QtCore.QPoint(2079, 1272)
+2025-12-27 00:18:41,830 - ui.tray_app - INFO - 菜单项数量: 4
+2025-12-27 00:18:41,830 - ui.tray_app - INFO - 菜单项 0: , 可见: True, 启用: True
+2025-12-27 00:18:41,831 - ui.tray_app - INFO - 菜单项 1: , 可见: True, 启用: True
+2025-12-27 00:18:41,831 - ui.tray_app - INFO - 菜单项 2: 启动剪贴板监听, 可见: True, 启用: True
+2025-12-27 00:18:41,831 - ui.tray_app - INFO - 菜单项 3: , 可见: True, 启用: True
+2025-12-27 00:18:45,611 - ui.tray_app - INFO - 菜单已关闭，结果: None
+2025-12-27 00:18:46,259 - ui.tray_app - INFO - 托盘图标被激活，原因: 3
+2025-12-27 00:18:47,066 - ui.tray_app - INFO - 托盘图标被激活，原因: 3
+2025-12-27 00:18:47,159 - ui.tray_app - INFO - 托盘图标被激活，原因: 2
+2025-12-27 00:18:47,166 - src.obsidian_writer - INFO - 找到 10 个笔记
+2025-12-27 00:18:47,167 - ui.notes_list_window - INFO - 加载了 10 个笔记
+2025-12-27 00:18:51,730 - ui.tray_app - INFO - 托盘图标被激活，原因: 1
+2025-12-27 00:18:51,730 - ui.tray_app - INFO - 右键点击，手动显示菜单
+2025-12-27 00:18:51,730 - ui.tray_app - INFO - 鼠标位置: PyQt5.QtCore.QPoint(2080, 1268)
+2025-12-27 00:18:51,731 - ui.tray_app - INFO - 菜单项数量: 4
+2025-12-27 00:18:51,731 - ui.tray_app - INFO - 菜单项 0: , 可见: True, 启用: True
+2025-12-27 00:18:51,731 - ui.tray_app - INFO - 菜单项 1: , 可见: True, 启用: True
+2025-12-27 00:18:51,731 - ui.tray_app - INFO - 菜单项 2: 启动剪贴板监听, 可见: True, 启用: True
+2025-12-27 00:18:51,731 - ui.tray_app - INFO - 菜单项 3: , 可见: True, 启用: True
+2025-12-27 00:18:53,702 - ui.tray_app - INFO - 菜单已关闭，结果: None
+2025-12-27 00:20:18,183 - src.obsidian_writer - INFO - Obsidian 写入器初始化，仓库路径: D:\my_files\sky_knowledge
+2025-12-27 00:20:18,184 - src.summarizer.ai - ERROR - 未安装 openai 库，请运行: pip install openai
+2025-12-27 00:20:18,184 - src.summary_manager - INFO - 摘要生成器初始化完成，模式: hybrid
+2025-12-27 00:20:18,184 - src.clipboard_monitor - INFO - 剪贴板监听器初始化完成，检查间隔: 1s, 最小长度: 50
+2025-12-27 00:20:18,184 - __main__ - INFO - Obsidian 笔记助手初始化完成，运行模式: tray
+2025-12-27 00:20:18,184 - __main__ - INFO - 启动托盘模式...
+2025-12-27 00:20:18,195 - src.obsidian_writer - INFO - Obsidian 写入器初始化，仓库路径: D:\my_files\sky_knowledge
+2025-12-27 00:20:18,196 - src.summarizer.ai - ERROR - 未安装 openai 库，请运行: pip install openai
+2025-12-27 00:20:18,196 - src.summary_manager - INFO - 摘要生成器初始化完成，模式: hybrid
+2025-12-27 00:20:18,196 - src.clipboard_monitor - INFO - 剪贴板监听器初始化完成，检查间隔: 1s, 最小长度: 50
+2025-12-27 00:20:18,527 - ui.tray_app - INFO - 菜单项: 创建笔记
+2025-12-27 00:20:18,528 - ui.tray_app - INFO - 菜单项: 列出笔记
+2025-12-27 00:20:18,528 - ui.tray_app - INFO - 菜单项: 读取笔记
+2025-12-27 00:20:18,528 - ui.tray_app - INFO - 菜单项: 搜索笔记
+2025-12-27 00:20:18,528 - ui.tray_app - INFO - 菜单分隔符 1
+2025-12-27 00:20:18,528 - ui.tray_app - INFO - 菜单项: 测试 AI 连接
+2025-12-27 00:20:18,528 - ui.tray_app - INFO - 菜单项: 设置仓库路径
+2025-12-27 00:20:18,528 - ui.tray_app - INFO - 菜单项: 配置设置
+2025-12-27 00:20:18,528 - ui.tray_app - INFO - 菜单分隔符 2
+2025-12-27 00:20:18,528 - ui.tray_app - INFO - 菜单项: 启动剪贴板监听
+2025-12-27 00:20:18,529 - ui.tray_app - INFO - 菜单分隔符 3
+2025-12-27 00:20:18,529 - ui.tray_app - INFO - 菜单项: 退出
+2025-12-27 00:20:18,529 - ui.tray_app - INFO - 菜单创建完成，菜单项数量: 12
+2025-12-27 00:20:18,529 - ui.tray_app - INFO - 菜单对象: <PyQt5.QtWidgets.QMenu object at 0x00000233AD532D50>
+2025-12-27 00:20:18,529 - ui.tray_app - INFO - 托盘图标对象: <PyQt5.QtWidgets.QSystemTrayIcon object at 0x00000233AD532E70>
+2025-12-27 00:20:18,529 - ui.tray_app - INFO - 托盘应用已启动
+2025-12-27 00:20:28,111 - ui.tray_app - INFO - 托盘图标被激活，原因: 1
+2025-12-27 00:20:29,267 - ui.tray_app - INFO - 托盘图标被激活，原因: 3
+2025-12-27 00:20:30,267 - ui.tray_app - INFO - 托盘图标被激活，原因: 1
+2025-12-27 00:21:59,425 - src.obsidian_writer - INFO - Obsidian 写入器初始化，仓库路径: D:\my_files\sky_knowledge
+2025-12-27 00:21:59,426 - src.summarizer.ai - ERROR - 未安装 openai 库，请运行: pip install openai
+2025-12-27 00:21:59,426 - src.summary_manager - INFO - 摘要生成器初始化完成，模式: hybrid
+2025-12-27 00:21:59,426 - src.clipboard_monitor - INFO - 剪贴板监听器初始化完成，检查间隔: 1s, 最小长度: 50
+2025-12-27 00:21:59,426 - __main__ - INFO - Obsidian 笔记助手初始化完成，运行模式: tray
+2025-12-27 00:21:59,426 - __main__ - INFO - 启动托盘模式...
+2025-12-27 00:21:59,442 - src.obsidian_writer - INFO - Obsidian 写入器初始化，仓库路径: D:\my_files\sky_knowledge
+2025-12-27 00:21:59,443 - src.summarizer.ai - ERROR - 未安装 openai 库，请运行: pip install openai
+2025-12-27 00:21:59,443 - src.summary_manager - INFO - 摘要生成器初始化完成，模式: hybrid
+2025-12-27 00:21:59,443 - src.clipboard_monitor - INFO - 剪贴板监听器初始化完成，检查间隔: 1s, 最小长度: 50
+2025-12-27 00:21:59,844 - ui.tray_app - INFO - 菜单项: 创建笔记
+2025-12-27 00:21:59,844 - ui.tray_app - INFO - 菜单项: 列出笔记
+2025-12-27 00:21:59,844 - ui.tray_app - INFO - 菜单项: 读取笔记
+2025-12-27 00:21:59,844 - ui.tray_app - INFO - 菜单项: 搜索笔记
+2025-12-27 00:21:59,845 - ui.tray_app - INFO - 菜单分隔符 1
+2025-12-27 00:21:59,845 - ui.tray_app - INFO - 菜单项: 测试 AI 连接
+2025-12-27 00:21:59,845 - ui.tray_app - INFO - 菜单项: 设置仓库路径
+2025-12-27 00:21:59,845 - ui.tray_app - INFO - 菜单项: 配置设置
+2025-12-27 00:21:59,845 - ui.tray_app - INFO - 菜单分隔符 2
+2025-12-27 00:21:59,845 - ui.tray_app - INFO - 菜单项: 启动剪贴板监听
+2025-12-27 00:21:59,845 - ui.tray_app - INFO - 菜单分隔符 3
+2025-12-27 00:21:59,845 - ui.tray_app - INFO - 菜单项: 退出
+2025-12-27 00:21:59,845 - ui.tray_app - INFO - 菜单创建完成，菜单项数量: 12
+2025-12-27 00:21:59,846 - ui.tray_app - INFO - 菜单对象: <PyQt5.QtWidgets.QMenu object at 0x000001778B722060>
+2025-12-27 00:21:59,846 - ui.tray_app - INFO - 托盘图标对象: <PyQt5.QtWidgets.QSystemTrayIcon object at 0x000001778B722F00>
+2025-12-27 00:21:59,846 - ui.tray_app - INFO - 托盘应用已启动
+2025-12-27 00:22:21,108 - ui.tray_app - INFO - 托盘图标被激活，原因: 1
+2025-12-27 00:22:21,108 - ui.tray_app - INFO - 右键点击，重新创建并显示菜单
+2025-12-27 00:22:49,337 - src.obsidian_writer - INFO - Obsidian 写入器初始化，仓库路径: D:\my_files\sky_knowledge
+2025-12-27 00:22:49,338 - src.summarizer.ai - ERROR - 未安装 openai 库，请运行: pip install openai
+2025-12-27 00:22:49,338 - src.summary_manager - INFO - 摘要生成器初始化完成，模式: hybrid
+2025-12-27 00:22:49,338 - src.clipboard_monitor - INFO - 剪贴板监听器初始化完成，检查间隔: 1s, 最小长度: 50
+2025-12-27 00:22:49,339 - __main__ - INFO - Obsidian 笔记助手初始化完成，运行模式: tray
+2025-12-27 00:22:49,339 - __main__ - INFO - 启动托盘模式...
+2025-12-27 00:22:49,352 - src.obsidian_writer - INFO - Obsidian 写入器初始化，仓库路径: D:\my_files\sky_knowledge
+2025-12-27 00:22:49,352 - src.summarizer.ai - ERROR - 未安装 openai 库，请运行: pip install openai
+2025-12-27 00:22:49,353 - src.summary_manager - INFO - 摘要生成器初始化完成，模式: hybrid
+2025-12-27 00:22:49,353 - src.clipboard_monitor - INFO - 剪贴板监听器初始化完成，检查间隔: 1s, 最小长度: 50
+2025-12-27 00:22:49,731 - ui.tray_app - INFO - 菜单项: 创建笔记
+2025-12-27 00:22:49,732 - ui.tray_app - INFO - 菜单项: 列出笔记
+2025-12-27 00:22:49,732 - ui.tray_app - INFO - 菜单项: 读取笔记
+2025-12-27 00:22:49,732 - ui.tray_app - INFO - 菜单项: 搜索笔记
+2025-12-27 00:22:49,733 - ui.tray_app - INFO - 菜单分隔符 1
+2025-12-27 00:22:49,733 - ui.tray_app - INFO - 菜单项: 测试 AI 连接
+2025-12-27 00:22:49,733 - ui.tray_app - INFO - 菜单项: 设置仓库路径
+2025-12-27 00:22:49,733 - ui.tray_app - INFO - 菜单项: 配置设置
+2025-12-27 00:22:49,734 - ui.tray_app - INFO - 菜单分隔符 2
+2025-12-27 00:22:49,734 - ui.tray_app - INFO - 菜单项: 启动剪贴板监听
+2025-12-27 00:22:49,734 - ui.tray_app - INFO - 菜单分隔符 3
+2025-12-27 00:22:49,734 - ui.tray_app - INFO - 菜单项: 退出
+2025-12-27 00:22:49,735 - ui.tray_app - INFO - 菜单创建完成，菜单项数量: 12
+2025-12-27 00:22:49,735 - ui.tray_app - INFO - 菜单对象: <PyQt5.QtWidgets.QMenu object at 0x0000021152AD2060>
+2025-12-27 00:22:49,735 - ui.tray_app - INFO - 托盘图标对象: <PyQt5.QtWidgets.QSystemTrayIcon object at 0x0000021152AD2F00>
+2025-12-27 00:22:49,735 - ui.tray_app - INFO - 托盘应用已启动
+2025-12-27 00:22:55,999 - ui.tray_app - INFO - 托盘图标被激活，原因: 1
+2025-12-27 00:22:55,999 - ui.tray_app - INFO - 右键点击，重新创建并显示菜单
+2025-12-27 00:22:55,999 - ui.tray_app - INFO - 临时菜单创建完成，菜单项数量: 12
+2025-12-27 00:23:20,891 - ui.tray_app - INFO - 托盘图标被激活，原因: 1
+2025-12-27 00:23:20,891 - ui.tray_app - INFO - 右键点击，重新创建并显示菜单
+2025-12-27 00:23:20,892 - ui.tray_app - INFO - 临时菜单创建完成，菜单项数量: 12
+2025-12-27 00:23:26,612 - ui.tray_app - INFO - 托盘图标被激活，原因: 1
+2025-12-27 00:23:26,612 - ui.tray_app - INFO - 右键点击，重新创建并显示菜单
+2025-12-27 00:23:26,613 - ui.tray_app - INFO - 临时菜单创建完成，菜单项数量: 12
+2025-12-27 00:23:31,455 - src.obsidian_writer - INFO - 找到 10 个笔记
+2025-12-27 00:23:31,455 - ui.notes_list_window - INFO - 加载了 10 个笔记
+2025-12-27 22:57:12,664 - src.obsidian_writer - INFO - Obsidian 写入器初始化，仓库路径: D:\my_files\sky_knowledge
+2025-12-27 22:57:13,242 - src.summarizer.ai - INFO - OpenAI 客户端初始化成功，模型: gpt-3.5-turbo
+2025-12-27 22:57:13,242 - src.summary_manager - INFO - 摘要生成器初始化完成，模式: hybrid
+2025-12-27 22:57:13,242 - src.clipboard_monitor - INFO - 剪贴板监听器初始化完成，检查间隔: 1s, 最小长度: 50
+2025-12-27 22:57:13,243 - __main__ - INFO - Obsidian 笔记助手初始化完成，运行模式: tray
+2025-12-27 22:57:13,243 - __main__ - INFO - 启动托盘模式...
+2025-12-27 22:57:13,288 - src.obsidian_writer - INFO - Obsidian 写入器初始化，仓库路径: D:\my_files\sky_knowledge
+2025-12-27 22:57:13,797 - src.summarizer.ai - INFO - OpenAI 客户端初始化成功，模型: gpt-3.5-turbo
+2025-12-27 22:57:13,797 - src.summary_manager - INFO - 摘要生成器初始化完成，模式: hybrid
+2025-12-27 22:57:13,797 - src.clipboard_monitor - INFO - 剪贴板监听器初始化完成，检查间隔: 1s, 最小长度: 50
+2025-12-27 22:57:14,376 - ui.tray_app - INFO - 菜单项: 创建笔记
+2025-12-27 22:57:14,377 - ui.tray_app - INFO - 菜单项: 列出笔记
+2025-12-27 22:57:14,377 - ui.tray_app - INFO - 菜单项: 读取笔记
+2025-12-27 22:57:14,377 - ui.tray_app - INFO - 菜单项: 搜索笔记
+2025-12-27 22:57:14,377 - ui.tray_app - INFO - 菜单分隔符 1
+2025-12-27 22:57:14,377 - ui.tray_app - INFO - 菜单项: 测试 AI 连接
+2025-12-27 22:57:14,377 - ui.tray_app - INFO - 菜单项: 设置仓库路径
+2025-12-27 22:57:14,378 - ui.tray_app - INFO - 菜单项: 配置设置
+2025-12-27 22:57:14,378 - ui.tray_app - INFO - 菜单分隔符 2
+2025-12-27 22:57:14,378 - ui.tray_app - INFO - 菜单项: 启动剪贴板监听
+2025-12-27 22:57:14,378 - ui.tray_app - INFO - 菜单分隔符 3
+2025-12-27 22:57:14,378 - ui.tray_app - INFO - 菜单项: 退出
+2025-12-27 22:57:14,379 - ui.tray_app - INFO - 菜单创建完成，菜单项数量: 12
+2025-12-27 22:57:14,379 - ui.tray_app - INFO - 菜单对象: <PyQt5.QtWidgets.QMenu object at 0x000002B6A19AB650>
+2025-12-27 22:57:14,379 - ui.tray_app - INFO - 托盘图标对象: <PyQt5.QtWidgets.QSystemTrayIcon object at 0x000002B6A19AB800>
+2025-12-27 22:57:14,379 - ui.tray_app - INFO - 托盘应用已启动
+2025-12-27 22:57:18,141 - ui.tray_app - INFO - 托盘图标被激活，原因: 1
+2025-12-27 22:57:18,141 - ui.tray_app - INFO - 右键点击，重新创建并显示菜单
+2025-12-27 22:57:18,142 - ui.tray_app - INFO - 临时菜单创建完成，菜单项数量: 12
+2025-12-27 22:59:26,111 - src.obsidian_writer - INFO - Obsidian 写入器初始化，仓库路径: D:\my_files\sky_knowledge
+2025-12-27 22:59:26,559 - src.summarizer.ai - INFO - OpenAI 客户端初始化成功，模型: gpt-3.5-turbo
+2025-12-27 22:59:26,559 - src.summary_manager - INFO - 摘要生成器初始化完成，模式: hybrid
+2025-12-27 22:59:26,559 - src.clipboard_monitor - INFO - 剪贴板监听器初始化完成，检查间隔: 1s, 最小长度: 50
+2025-12-27 22:59:26,559 - __main__ - INFO - Obsidian 笔记助手初始化完成，运行模式: tray
+2025-12-27 22:59:26,559 - __main__ - INFO - 启动托盘模式...
+2025-12-27 22:59:26,571 - src.obsidian_writer - INFO - Obsidian 写入器初始化，仓库路径: D:\my_files\sky_knowledge
+2025-12-27 22:59:27,012 - src.summarizer.ai - INFO - OpenAI 客户端初始化成功，模型: gpt-3.5-turbo
+2025-12-27 22:59:27,012 - src.summary_manager - INFO - 摘要生成器初始化完成，模式: hybrid
+2025-12-27 22:59:27,012 - src.clipboard_monitor - INFO - 剪贴板监听器初始化完成，检查间隔: 1s, 最小长度: 50
+2025-12-27 22:59:27,356 - ui.tray_app - INFO - 菜单项: 创建笔记
+2025-12-27 22:59:27,356 - ui.tray_app - INFO - 菜单项: 列出笔记
+2025-12-27 22:59:27,356 - ui.tray_app - INFO - 菜单项: 读取笔记
+2025-12-27 22:59:27,356 - ui.tray_app - INFO - 菜单项: 搜索笔记
+2025-12-27 22:59:27,357 - ui.tray_app - INFO - 菜单分隔符 1
+2025-12-27 22:59:27,357 - ui.tray_app - INFO - 菜单项: 测试 AI 连接
+2025-12-27 22:59:27,357 - ui.tray_app - INFO - 菜单项: 设置仓库路径
+2025-12-27 22:59:27,357 - ui.tray_app - INFO - 菜单项: 配置设置
+2025-12-27 22:59:27,358 - ui.tray_app - INFO - 菜单分隔符 2
+2025-12-27 22:59:27,358 - ui.tray_app - INFO - 菜单项: 启动剪贴板监听
+2025-12-27 22:59:27,358 - ui.tray_app - INFO - 菜单分隔符 3
+2025-12-27 22:59:27,358 - ui.tray_app - INFO - 菜单项: 退出
+2025-12-27 22:59:27,359 - ui.tray_app - INFO - 菜单创建完成，菜单项数量: 12
+2025-12-27 22:59:27,359 - ui.tray_app - INFO - 菜单对象: <PyQt5.QtWidgets.QMenu object at 0x0000024A0838B650>
+2025-12-27 22:59:27,359 - ui.tray_app - INFO - 托盘图标对象: <PyQt5.QtWidgets.QSystemTrayIcon object at 0x0000024A0838B800>
+2025-12-27 22:59:27,359 - ui.tray_app - INFO - 托盘应用已启动
+2025-12-27 22:59:31,594 - ui.tray_app - INFO - 托盘图标被激活，原因: 1
+2025-12-27 22:59:31,594 - ui.tray_app - INFO - 右键点击，重新创建并显示菜单
+2025-12-27 22:59:31,595 - ui.tray_app - INFO - 临时菜单创建完成，菜单项数量: 12
+2025-12-27 22:59:42,208 - src.clipboard_monitor - INFO - 剪贴板监听已启动
+2025-12-27 22:59:46,831 - ui.tray_app - INFO - 托盘图标被激活，原因: 1
+2025-12-27 22:59:46,831 - ui.tray_app - INFO - 右键点击，重新创建并显示菜单
+2025-12-27 22:59:46,832 - ui.tray_app - INFO - 临时菜单创建完成，菜单项数量: 12
+2025-12-27 22:59:48,194 - ui.tray_app - INFO - 托盘图标被激活，原因: 1
+2025-12-27 22:59:48,194 - ui.tray_app - INFO - 右键点击，重新创建并显示菜单
+2025-12-27 22:59:48,195 - ui.tray_app - INFO - 临时菜单创建完成，菜单项数量: 12
+2025-12-27 22:59:51,220 - src.clipboard_monitor - INFO - 剪贴板监听已停止
+2025-12-27 22:59:51,323 - ui.tray_app - INFO - 托盘图标被激活，原因: 1
+2025-12-27 22:59:51,324 - ui.tray_app - INFO - 右键点击，重新创建并显示菜单
+2025-12-27 22:59:51,324 - ui.tray_app - INFO - 临时菜单创建完成，菜单项数量: 12
+2025-12-27 23:00:01,686 - src.config - INFO - 配置文件保存成功: D:\my_files\2025\LLM-Trae\obsidian_auto_notes\config\config.yaml
+2025-12-27 23:00:02,922 - ui.config_dialog - INFO - 配置已保存
+2025-12-27 23:00:35,559 - ui.tray_app - INFO - 托盘图标被激活，原因: 1
+2025-12-27 23:00:35,560 - ui.tray_app - INFO - 右键点击，重新创建并显示菜单
+2025-12-27 23:00:35,561 - ui.tray_app - INFO - 临时菜单创建完成，菜单项数量: 12
+2025-12-27 23:04:37,915 - src.obsidian_writer - INFO - Obsidian 写入器初始化，仓库路径: D:\my_files\sky_knowledge
+2025-12-27 23:04:37,916 - src.summarizer.ai - ERROR - 未安装 openai 库，请运行: pip install openai
+2025-12-27 23:04:37,916 - src.summary_manager - INFO - 摘要生成器初始化完成，模式: hybrid
+2025-12-27 23:04:37,916 - src.clipboard_monitor - INFO - 剪贴板监听器初始化完成，检查间隔: 1s, 最小长度: 50
+2025-12-27 23:04:37,917 - __main__ - INFO - Obsidian 笔记助手初始化完成，运行模式: tray
+2025-12-27 23:04:37,917 - __main__ - INFO - 启动托盘模式...
+2025-12-27 23:04:37,932 - src.obsidian_writer - INFO - Obsidian 写入器初始化，仓库路径: D:\my_files\sky_knowledge
+2025-12-27 23:04:37,933 - src.summarizer.ai - ERROR - 未安装 openai 库，请运行: pip install openai
+2025-12-27 23:04:37,933 - src.summary_manager - INFO - 摘要生成器初始化完成，模式: hybrid
+2025-12-27 23:04:37,934 - src.clipboard_monitor - INFO - 剪贴板监听器初始化完成，检查间隔: 1s, 最小长度: 50
+2025-12-27 23:04:38,208 - ui.tray_app - INFO - 托盘应用已启动
+2025-12-27 23:05:52,620 - ui.tray_app - INFO - 托盘图标被激活，原因: 1
+2025-12-27 23:05:52,621 - ui.tray_app - INFO - 右键点击，重新创建并显示菜单
+2025-12-27 23:05:52,625 - ui.tray_app - INFO - 临时菜单创建完成，菜单项数量: 12
+2025-12-27 23:06:00,136 - ui.tray_app - INFO - 托盘图标被激活，原因: 1
+2025-12-27 23:06:00,136 - ui.tray_app - INFO - 右键点击，重新创建并显示菜单
+2025-12-27 23:06:00,137 - ui.tray_app - INFO - 临时菜单创建完成，菜单项数量: 12
+2025-12-27 23:06:03,442 - src.obsidian_writer - INFO - 找到 10 个笔记
+2025-12-27 23:06:03,442 - ui.notes_list_window - INFO - 加载了 10 个笔记
+2025-12-27 23:26:11,997 - ui.tray_app - INFO - 托盘图标被激活，原因: 1
+2025-12-27 23:26:11,997 - ui.tray_app - INFO - 右键点击，重新创建并显示菜单
+2025-12-27 23:26:11,998 - ui.tray_app - INFO - 临时菜单创建完成，菜单项数量: 12
+2025-12-27 23:26:24,952 - ui.tray_app - INFO - 托盘图标被激活，原因: 1
+2025-12-27 23:26:24,953 - ui.tray_app - INFO - 右键点击，重新创建并显示菜单
+2025-12-27 23:26:24,955 - ui.tray_app - INFO - 临时菜单创建完成，菜单项数量: 12
+2025-12-27 23:26:51,283 - src.config - INFO - 配置文件保存成功: D:\my_files\2025\LLM-Trae\obsidian_auto_notes\config\config.yaml
+2025-12-27 23:26:52,383 - ui.config_dialog - INFO - 配置已保存
+2025-12-27 23:41:34,511 - src.obsidian_writer - INFO - Obsidian 写入器初始化，仓库路径: D:\my_files\sky_knowledge
+2025-12-27 23:41:34,512 - src.summarizer.ai - ERROR - 未安装 openai 库，请运行: pip install openai
+2025-12-27 23:41:34,512 - src.summary_manager - INFO - 摘要生成器初始化完成，模式: offline
+2025-12-27 23:41:34,512 - src.clipboard_monitor - INFO - 剪贴板监听器初始化完成，检查间隔: 1s, 最小长度: 50
+2025-12-27 23:41:34,512 - __main__ - INFO - Obsidian 笔记助手初始化完成，运行模式: tray
+2025-12-27 23:41:34,512 - __main__ - INFO - 启动托盘模式...
+2025-12-27 23:41:34,535 - src.obsidian_writer - INFO - Obsidian 写入器初始化，仓库路径: D:\my_files\sky_knowledge
+2025-12-27 23:41:34,536 - src.summarizer.ai - ERROR - 未安装 openai 库，请运行: pip install openai
+2025-12-27 23:41:34,536 - src.summary_manager - INFO - 摘要生成器初始化完成，模式: offline
+2025-12-27 23:41:34,536 - src.clipboard_monitor - INFO - 剪贴板监听器初始化完成，检查间隔: 1s, 最小长度: 50
+2025-12-27 23:41:34,893 - ui.tray_app - INFO - 托盘应用已启动
+2025-12-27 23:42:19,523 - ui.tray_app - INFO - 托盘图标被激活，原因: 1
+2025-12-27 23:42:19,526 - ui.tray_app - INFO - 右键点击，重新创建并显示菜单
+2025-12-27 23:42:19,531 - ui.tray_app - INFO - 临时菜单创建完成，菜单项数量: 12
